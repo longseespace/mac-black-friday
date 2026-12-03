@@ -1,0 +1,21 @@
+{
+  "name": "Taskade",
+  "url": "https://www.taskade.com/pricing",
+  "platforms": ["macOS", "iOS", "iPadOS"],
+  "category": "productivity",
+  "description": "Taskade Genesis turns one prompt into a working app. Taskade EVE is the agent in the workspace that remembers the work and runs the next step.",
+  "discount": "30% off first year",
+  "code": "CYBER",
+  "prices": [
+    {
+      "plan": "Pro, yearly",
+      "before": 120,
+      "after": 84
+    }
+  ],
+  "starts": "2026-11-27",
+  "ends": "2026-12-15",
+  "terms": "New subscribers. Yearly plans (Max monthly OK). Monthly Starter, Pro and Business excluded. Type CYBER at checkout. Promo through Dec 31 on pricing.",
+  "maker": "TASKCADE INC.",
+  "makerUrl": "https://www.taskade.com"
+}
